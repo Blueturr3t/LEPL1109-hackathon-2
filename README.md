@@ -1,2 +1,6 @@
 # LEPL1109-hackathon-2
-Repo pour le deuxième hackathon
+TODO: faire hackathon
+
+## N'OUBLIEZ PAS DE COMMENTER LE CODE, ON DOIT TOUS COMPRENDRE CHAQUE PARTIE
+
+Bon amusement ^^
